@@ -2,6 +2,10 @@
   <img alt="Bem-vindo ao meu perfil! Eu sou o Felipe Dev. Hello, world!" src="https://readme-typing-svg.demolab.com/?size=25&amp;duration=3200&amp;pause=1000&amp;color=7EE787&amp;background=0D1117&amp;center=true&amp;vCenter=true&amp;width=840&amp;height=96&amp;lines=Bem-vindo%20ao%20meu%20perfil!;Eu%20sou%20o%20Felipe%20Dev.;Hello%2C%20world!">
 </p>
 
+<p align="center">
+  <img src="./capa-github.jpg" width="700" alt="Silhueta do Octocat em meio a feixes de luz coloridos em um fundo escuro">
+</p>
+
 # Olá, eu sou o Felipe 👋
 
 Estudo **Ciência da Computação no Grupo Anchieta**. Estou no **6º semestre**, com conclusão prevista para **dezembro de 2028**. Tenho interesse em desenvolvimento de software e análise de sistemas e estou aberto a oportunidades de estágio em tecnologia.
