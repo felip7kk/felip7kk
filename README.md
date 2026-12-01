@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./capa-github.jpg" width="700" alt="Silhueta do Octocat em meio a feixes de luz coloridos em um fundo escuro">
+  <img src="./capa-panoramica.png" width="100%" alt="Silhueta do Octocat em meio a feixes de luz coloridos em um fundo escuro">
 </p>
 
 # Olá, eu sou o Felipe 👋
